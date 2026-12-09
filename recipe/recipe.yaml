@@ -1,5 +1,5 @@
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-google
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-google/certbot_dns_google-${{ version }}.tar.gz
-  sha256: 39482de62350337e197a0a422d5ec31548e04c24315715f34a05a3aea76044a3
+  sha256: 9de62afbf5bfadb866535c4755eeca1ac939d158cd8e17b0864e99c7f03068ca
 
 build:
   noarch: python
